@@ -1,4 +1,5 @@
 ### EX6 Information Retrieval Using Vector Space Model in Python
+### date : 5-11-2026
 ### NAME : SAMYUKTH A
 ### REG NO: 212225240134
 ### AIM: To implement Information Retrieval Using Vector Space Model in Python.
